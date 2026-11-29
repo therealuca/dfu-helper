@@ -11,10 +11,6 @@ Run **DFU Guide 2.4.exe** on Windows 10 or 11. Connect one iPhone, iPad, or iPod
 - For a Mac, the Windows app serves as a timer. Connect the affected Mac to another Mac running macOS 14 or later and confirm DFU in Finder on that Mac. Use the DFU port link in the app to find the right port.
 - Entering DFU mode is separate from restoring firmware. If you choose Restore in Apple's software, it can erase the device.
 
-## Build
-
-Unzip the source, then run `Build.ps1` in PowerShell. It uses the .NET Framework compiler included with Windows 10 and 11 and places the executable alongside the script by default.
-
 ## References
 
 - [iFixit DFU button sequences](https://www.ifixit.com/News/41428/everything-you-need-to-know-about-dfu-mode-for-ios-devices)
